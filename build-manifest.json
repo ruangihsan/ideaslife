@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-13T11:34:44.200Z",
+  "target": "zip",
+  "outputDir": "C:\\Users\\IHSAN\\AppData\\Roaming\\Site Generator Pro\\output-targets\\zip",
+  "targetUrl": "https://ruangihsan.github.io",
+  "siteTitle": "Daily Idea Hub",
+  "siteTagline": "Practical inspiration for home, food, and everyday creativity",
+  "theme": "lifestyle",
+  "targetCategories": [],
+  "expectedFiles": {
+    "index": "index.html",
+    "sitemap": "sitemap.xml",
+    "robots": "robots.txt",
+    "llms": "llms.txt",
+    "favicon": "favicon.svg",
+    "logo": "logo.svg"
+  },
+  "verificationDomains": [
+    "https://ruangihsan.github.io",
+    "https://ruangihsan.github.io"
+  ],
+  "deployedAt": "2026-12-13T11:35:04.717Z",
+  "deployedTarget": "zip",
+  "verificationFiles": []
+}
