@@ -14,5 +14,5 @@ Disallow: /drafts/
 Disallow: /private/
 Disallow: /tmp/
 
-Sitemap: https://ruangihsan.github.io/sitemap.xml
-# Feeds: https://ruangihsan.github.io/feed.xml and https://ruangihsan.github.io/feed.atom.xml
+Sitemap: https://ideas-life90.pages.dev/sitemap.xml
+# Feeds: https://ideas-life90.pages.dev/feed.xml and https://ideas-life90.pages.dev/feed.atom.xml
